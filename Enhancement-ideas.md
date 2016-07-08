@@ -11,12 +11,11 @@
 
 * include other segments, link multiple trees
 * reassortment analysis
-​
-​
+​​
 ## database
 
 * fix lack of old sequences and titers
-* direct integration of database download into augur pipe line
+* direct integration of database download into augur pipeline
 * include all 8 segments
 * maybe xls export would be more flexible than fasta
 ​
