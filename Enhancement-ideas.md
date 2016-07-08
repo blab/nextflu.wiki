@@ -9,7 +9,7 @@
 ​
 ## big nextflu items
 
-* include other segments, link multiple trees, 
+* include other segments, link multiple trees
 * reassortment analysis
 ​
 ​
