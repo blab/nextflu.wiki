@@ -26,3 +26,12 @@
 * automated reports?
 ​* list of clades (mutations) of concern
 * snapshots important --- provide nextflu "freeze" along with report
+
+## priority queue
+
+1. Geographic distribution and sample count
+2. Hopeful monsters (flag mutations and measure clade growth)
+3. Passage mutations (tooltip listing passage, coloring option)
+4. HI enriched site
+5. Incorporate neutralization assays (maybe with a scaling, validate titers)
+6. Egg culture
